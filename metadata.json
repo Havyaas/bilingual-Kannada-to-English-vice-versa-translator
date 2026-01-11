@@ -1,0 +1,8 @@
+
+{
+  "name": "Bilingual Bridge: English-Kannada Live Translator",
+  "description": "A high-performance real-time bilingual translator using Gemini Live API to seamlessly translate between English and Kannada with low-latency audio interaction.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
